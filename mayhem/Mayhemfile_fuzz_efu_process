@@ -1,0 +1,9 @@
+project: savantenvs/ESPixelStick
+target: fuzz_efu_process
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_efu_process/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_efu_process
+    libfuzzer: true
+    timeout: 10
