@@ -1,0 +1,6 @@
+sketch_one_chunk ok=1 err=0 msg=- begins=1 ends=1 written=100 cmd=0 hash=d30acafd
+sketch_chunk16 ok=1 err=0 msg=- begins=1 ends=1 written=100 cmd=0 hash=d30acafd
+fs_image ok=1 err=0 msg=- begins=1 ends=1 written=64 cmd=100 hash=e8bf8d45
+bad_sig ok=0 err=100 msg=Invalid EFU Signature begins=0 ends=0 written=0 cmd=-1 hash=811c9dc5
+bad_record ok=0 err=101 msg=Unknown Record Type begins=0 ends=0 written=0 cmd=-1 hash=811c9dc5
+too_big ok=0 err=4 msg=Not enough space in partition begins=1 ends=0 written=0 cmd=-1 hash=811c9dc5

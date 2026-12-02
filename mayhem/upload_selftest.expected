@@ -1,0 +1,5 @@
+chunked_5000 exists=1 size=5000 hash=c252e755 sd=[show.fseq,] listed=1
+single_chunk exists=1 size=10 hash=f617373e sd=[small.fseq,] listed=1
+odd_chunks exists=1 size=4097 hash=d9461866 sd=[odd.fseq,] listed=1
+index_gap exists=0 size=0 hash=00000000 sd=[] listed=0
+two_files exists=1 size=700 hash=54450641 sd=[a.fseq,b.fseq,] listed=2

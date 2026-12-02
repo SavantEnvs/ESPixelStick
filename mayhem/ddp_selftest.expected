@@ -1,0 +1,9 @@
+data_push pkts=1 bytes=0.0156 errors=0 lasterr=- out=0:01,1:02,2:03,3:04,4:05,5:06 reply=- json=-
+data_offset pkts=1 bytes=0.0127 errors=0 lasterr=- out=10:aa,11:bb,12:cc reply=- json=-
+bad_version pkts=1 bytes=0.0117 errors=1 lasterr=Incorrect version. Flags1: 0x81 out=- reply=- json=-
+offset_past_end pkts=1 bytes=0.0117 errors=1 lasterr=Too much data received. Entire PDU discarded out=- reply=- json=-
+clamped_at_end pkts=1 bytes=0.0137 errors=1 lasterr=Too much data received. Discarding 2 bytes of data out=3598:11,3599:22 reply=- json=-
+query_status pkts=1 bytes=0.0098 errors=0 lasterr=- out=- reply=45/251/714 json={"status":{"man":"ESPixelStick","mod":"V4","ver":"4.x-dev","HostName":"","HostDescription":"","Platform":"ESPixelStick","Variant":"ESP8266_Generic","SubPlatform":"","backgroundColor":"","Mode":"bridge","Version":"4.x-dev","Branch":"","multisync":false,"OSVersion":"","OSRelease":"","channelRanges":"0","majorVersion":4,"minorVersion":0,"typeId":194,"channelInputsEnabled":true,"channelOutputsEnabled":true,"UUID":"02:00:00:00:00:01","rssi":-50,"IPS":["192.168.1.50"]}}
+query_config pkts=1 bytes=0.0098 errors=0 lasterr=- out=- reply=45/250/755 json={"config":{"HostName":"","HostDescription":"","Platform":"ESPixelStick","Variant":"ESP8266_Generic","SubPlatform":"","backgroundColor":"","Mode":"bridge","Version":"4.x-dev","Branch":"","multisync":false,"OSVersion":"","OSRelease":"","channelRanges":"0","majorVersion":4,"minorVersion":0,"typeId":194,"channelInputsEnabled":true,"channelOutputsEnabled":true,"UUID":"02:00:00:00:00:01","rssi":-50,"IPS":["192.168.1.50"],"id":"","ip":"192.168.1.50","hardwareType":"ESP8266_Generic","type":194,"num_chan":3600}}
+query_unknown pkts=1 bytes=0.0098 errors=1 lasterr=Unsupported query: 0 out=- reply=- json=-
+reply_ignored pkts=1 bytes=0.0098 errors=0 lasterr=- out=- reply=- json=-
